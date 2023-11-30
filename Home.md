@@ -14,12 +14,12 @@ In February 2022, AI Co-Design workgroup was officially kicked off with a group 
 
 ## Leadership
 
-* FTI Program Chairs
+### FTI Program Chairs
 
 * [Allan Smith](mailto:allan.smith@opencompute.org) (Facebook)
 * [Lesya Dymyd](mailto:lesya.dymyd@opencompute.org) (2crsi)
 
-* Workstream Tech Chair
+### Workstream Tech Chair
 
 * [Weifeng Zhang](https://www.linkedin.com/in/weifeng-zhang-9021aa3/) (Lightelligence)
 
